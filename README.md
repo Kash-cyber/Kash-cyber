@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Kash-cyber
 - 👀 I’m interested in data science,ML and python webdevelopment
 - 🌱 I’m currently learning Data science 
-- 💞️ I’m looking to collaborate on ...
+- 💞️ I’m looking to collaborate on project related to DataScience, AI or ML
 - 📫 How to reach me ...
 
 <!---
