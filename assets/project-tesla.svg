@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="236" viewBox="0 0 560 236" role="img" aria-labelledby="title">
+  <title id="title">tesla-vs-gamestop-analysis</title>
+  <rect width="560" height="236" fill="#f6f1e9"/>
+  <rect x="6" y="6" width="548" height="224" rx="18" fill="#faf7f2" stroke="#8a3b2a" stroke-width="1.8"/>
+  <text x="28" y="50" fill="#8a3b2a" font-family="Georgia, 'Times New Roman', Times, serif" font-size="22">tesla-vs-gamestop-analysis</text>
+  <text x="28" y="90" fill="#1c1b19" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Pulled daily prices with yfinance &amp; scraped quarterly revenue</text>
+  <text x="28" y="114" fill="#6b665d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">with BeautifulSoup. Tesla r = 0.91, GameStop r = 0.33.</text>
+  <line x1="28" y1="166" x2="532" y2="166" stroke="#ddd6cb" stroke-width="1"/>
+  <rect x="28" y="184" width="70" height="28" rx="14" fill="#f6f1e9" stroke="#8a3b2a" stroke-width="1.2"/>
+  <text x="63.0" y="203" text-anchor="middle" fill="#8a3b2a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Python</text>
+  <rect x="106" y="184" width="70" height="28" rx="14" fill="#f6f1e9" stroke="#8a3b2a" stroke-width="1.2"/>
+  <text x="141.0" y="203" text-anchor="middle" fill="#8a3b2a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">pandas</text>
+  <rect x="184" y="184" width="85" height="28" rx="14" fill="#f6f1e9" stroke="#8a3b2a" stroke-width="1.2"/>
+  <text x="226.5" y="203" text-anchor="middle" fill="#8a3b2a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">yfinance</text>
+  <rect x="277" y="184" width="123" height="28" rx="14" fill="#f6f1e9" stroke="#8a3b2a" stroke-width="1.2"/>
+  <text x="338.5" y="203" text-anchor="middle" fill="#8a3b2a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">BeautifulSoup</text>
+  <rect x="408" y="184" width="70" height="28" rx="14" fill="#f6f1e9" stroke="#8a3b2a" stroke-width="1.2"/>
+  <text x="443.0" y="203" text-anchor="middle" fill="#8a3b2a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Plotly</text>
+</svg>
