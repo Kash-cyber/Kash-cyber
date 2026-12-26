@@ -1,42 +1,102 @@
-# Hi, I'm Kashaf Malik
+<p align="center">
+  <img src="./assets/banner.svg" alt="Kashaf Malik — Data Science &amp; Analytics, AI/ML Intern, IBM Certified Data Scientist" width="100%" />
+</p>
 
-Software Engineering student at Virtual University of Pakistan (2024–2028) in Lahore, Pakistan, focused on data science and machine learning. I completed the IBM Data Science Professional Certificate in December 2026, and I learn by building end-to-end projects: collecting and cleaning real data, analysing it, and explaining the results, including their limitations.
+<p align="center">
+  <a href="https://www.linkedin.com/in/kashaf-malik17072004/"><img src="https://img.shields.io/badge/LINKEDIN-8A3B2A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=F6F1E9" alt="LinkedIn" /></a>
+  <a href="https://kashafmalik-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-8A3B2A?style=for-the-badge&amp;logo=netlify&amp;logoColor=F6F1E9" alt="Portfolio" /></a>
+  <a href="https://www.credly.com/users/kashaf-malik17072004"><img src="https://img.shields.io/badge/CREDLY-8A3B2A?style=for-the-badge&amp;logo=credly&amp;logoColor=F6F1E9" alt="Credly" /></a>
+  <a href="mailto:kashafqaiser1707@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8A3B2A?style=for-the-badge&amp;logo=gmail&amp;logoColor=F6F1E9" alt="Email" /></a>
+</p>
 
-## What I'm working on now
+<img src="./assets/heading-about.svg" alt="&lt; about &gt;" width="100%" />
 
-- **Data Analyst Intern at NexLevr** (remote, Dec 2026 – present): self-paced, task-based data analysis assignments with Python, SQL and Excel.
-- **AI/ML Intern at Intern Net** (remote, Dec 2026 – present): virtual internship covering machine learning model building and evaluation in Python.
-- Took part in **MLH Global Hack Week: Open Source Week** (Dec 2026), where I built my first Grok Bot and finished with 27 points.
-- Competed in the **International Machine Learning Competition (IMLC) 2026** Qualification Round (Senior group). Results are due Dec 28, 2026.
+```python
+kashaf = {
+    "name": "Kashaf Malik",
+    "degree": "BS Software Engineering @ Virtual University of Pakistan",
+    "current_roles": [
+        "Data Analyst Intern @ NEXLEVR",
+        "AI/ML Intern @ InternNet",
+    ],
+    "certifications": [
+        "IBM Data Science Professional Certificate",
+        "Microsoft Certified: Azure AI Fundamentals",
+    ],
+    "skills": [
+        "Python", "SQL", "pandas", "NumPy", "scikit-learn",
+        "TensorFlow", "Power BI", "Tableau", "Plotly", "Excel",
+    ],
+    "open_to": "Internships & entry-level Data Analytics / AI-ML roles",
+}
+```
 
-## Featured projects
+Also certified in Artificial Intelligence (NAVTTC, May 2026) and Data Analytics & Business Intelligence (DigiSkills, Mar 2026). Based in Lahore, Pakistan.
 
-| Project | What it shows |
-|---|---|
-| [**Tesla vs. GameStop: Do Share Prices Follow the Business?**](https://github.com/Kash-cyber/tesla-vs-gamestop-analysis) | Pulled prices with yfinance and scraped revenue with BeautifulSoup. Tesla returned 129× since its IPO, and its price tracked revenue closely (r = 0.91) while GameStop's didn't (r = 0.33). |
-| [**Chicago Public Schools: SQL Analysis of Safety, Attendance & Enrollment**](https://github.com/Kash-cyber/chicago-school-analysis) | Loaded 566 schools into SQLite and answered 12 analytical questions. 7 of the 8 schools below 70% attendance are high schools, and the analysis documents data-quality traps such as numbers stored as text. |
-| [**Potato Leaf Disease Detection with a CNN**](https://github.com/Kash-cyber/Potato-disease-cnn) | Built a TensorFlow/Keras CNN from scratch on 2,152 leaf images that reached 95% accuracy by epoch 9. Audited the pipeline, found that about 79% of the original "test" images were also in training, and rebuilt it leak-free. |
+<img src="./assets/heading-experience.svg" alt="&lt; experience &gt;" width="100%" />
 
-My portfolio site has more detail and visuals: [kashafmalik-portfolio.netlify.app](https://kashafmalik-portfolio.netlify.app/)
+<table>
+  <tr>
+    <td width="34%" valign="top">
+      <strong>Data Analyst Intern, NEXLEVR</strong><br />
+      Remote · Dec 2026 – Present
+    </td>
+    <td valign="top">
+      Cleaning, analyzing, and visualizing real-world datasets through task-based analytics assignments.<br />
+      Stack: Python, SQL, Excel
+    </td>
+  </tr>
+  <tr>
+    <td width="34%" valign="top">
+      <strong>AI/ML Intern, InternNet</strong><br />
+      Remote · Dec 2026 – Present
+    </td>
+    <td valign="top">
+      Building, training, and evaluating machine learning workflows in Python.<br />
+      Stack: Python, scikit-learn, TensorFlow
+    </td>
+  </tr>
+  <tr>
+    <td width="34%" valign="top">
+      <strong>Activities &amp; Competitions</strong><br />
+      Dec 2026
+    </td>
+    <td valign="top">
+      Major League Hacking Global Hack Week: Open Source Week (Dec 2026) — built a first Grok Bot and finished with 27 points.<br />
+      International Machine Learning Competition (IMLC) 2026 Qualification Round (Senior group). Results due Dec 28, 2026.
+    </td>
+  </tr>
+</table>
 
-## Toolkit
+<img src="./assets/heading-projects.svg" alt="&lt; projects &gt;" width="100%" />
 
-- **Languages and data:** Python (pandas, NumPy), SQL (SQLite)
-- **Machine learning:** scikit-learn, TensorFlow/Keras
-- **Visualization and BI:** Matplotlib, Plotly, Power BI, Excel
-- **Data collection:** yfinance, BeautifulSoup
-- **Cloud:** Azure AI
-- **Workflow:** Git, GitHub, Jupyter
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kash-cyber/tesla-vs-gamestop-analysis">
+        <img src="./assets/project-tesla.svg" alt="tesla-vs-gamestop-analysis — Tesla vs GameStop price-to-revenue correlation" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kash-cyber/chicago-school-analysis">
+        <img src="./assets/project-chicago.svg" alt="chicago-school-analysis — SQL analysis of 566 Chicago Public Schools" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kash-cyber/Potato-disease-cnn">
+        <img src="./assets/project-potato.svg" alt="Potato-disease-cnn — TensorFlow CNN with a train/test leakage audit" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kash-cyber/Portfolio">
+        <img src="./assets/project-portfolio.svg" alt="Portfolio — Data Science and Analytics site on Netlify" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-## Certifications
-
-- IBM Data Science Professional Certificate (Dec 2026)
-- Microsoft Certified: Azure AI Fundamentals (Jun 2026)
-- Artificial Intelligence (Machine Learning / Deep Learning), NAVTTC (May 2026)
-- Data Analytics and Business Intelligence, DigiSkills (Mar 2026)
-
-## Contact
-
-- Portfolio: [kashafmalik-portfolio.netlify.app](https://kashafmalik-portfolio.netlify.app/)
-- LinkedIn: [linkedin.com/in/kashaf-malik17072004](https://www.linkedin.com/in/kashaf-malik17072004/)
-- Email: [kashafqaiser1707@gmail.com](mailto:kashafqaiser1707@gmail.com)
+<p align="center">
+  Portfolio site: <a href="https://kashafmalik-portfolio.netlify.app/">kashafmalik-portfolio.netlify.app</a>
+</p>
